@@ -64,6 +64,41 @@ codex-harness/
 
 ## 使用方式
 
+### 通过 npx 安装
+
+如果你已经把这个仓库发布到 npm：
+
+```bash
+npx codex-harness
+```
+
+如果你想直接从 GitHub 仓库安装：
+
+```bash
+npx github:yuguaa/codex-harness
+```
+
+默认会安装到：
+
+```text
+$CODEX_HOME/skills/codex-harness
+```
+
+如果没有设置 `CODEX_HOME`，则安装到：
+
+```text
+~/.codex/skills/codex-harness
+```
+
+常用参数：
+
+```bash
+npx github:yuguaa/codex-harness --force
+npx github:yuguaa/codex-harness --target ~/.codex/skills
+```
+
+### 手动安装
+
 1. 把 `codex-harness/` 放进你的 Codex skills 目录，或按你的技能加载方式引用它
 2. 在复杂任务开始时触发 `codex-harness`
 3. 对于 `L2` / `L3` 任务，按模板在项目根目录建立 `.planning/`

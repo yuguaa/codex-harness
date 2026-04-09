@@ -1,0 +1,18 @@
+{
+  "name": "codex-harness",
+  "version": "0.1.0",
+  "description": "Installer for the Codex Harness skill.",
+  "license": "MIT",
+  "bin": {
+    "codex-harness": "./scripts/install.js"
+  },
+  "files": [
+    "LICENSE",
+    "README.md",
+    "codex-harness",
+    "scripts"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
