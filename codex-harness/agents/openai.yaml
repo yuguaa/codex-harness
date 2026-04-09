@@ -1,0 +1,4 @@
+version: 1
+display_name: Codex Harness
+short_description: 面向复杂任务的 Codex harness 执行流
+default_prompt: 使用 codex-harness workflow 先收敛边界和计划，再按可验证闭环推进实现、验证与交接，避免补丁式方案。
